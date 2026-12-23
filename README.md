@@ -86,8 +86,6 @@ always
 
 ![Gemini](https://img.shields.io/badge/Gemini-000000?style=flat-square&logo=googlegemini&logoColor=FF2A2A)
 ![Antigravity](https://img.shields.io/badge/Antigravity-000000?style=flat-square&logoColor=FF2A2A)
-![OpenClaw](https://img.shields.io/badge/OpenClaw-000000?style=flat-square&logoColor=FF2A2A)
-![AI Agents](https://img.shields.io/badge/AI%20Agents-000000?style=flat-square&logoColor=FF2A2A)
 
 <br />
 
